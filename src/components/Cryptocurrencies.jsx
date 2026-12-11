@@ -46,8 +46,9 @@ const Cryptocurrencies = ({simplified}) => {
             key={currency.uuid}
           >
  
-            <Link key={currency.uuid} to={`/crypto/${currency.uuid}`}>
+            <Link className="crypto-card-link" to={`/crypto/${currency.uuid}`}>
               <Card
+                className="crypto-data-card"
                 title={`${currency.rank}. ${currency.name}`}
                 extra={<img className="crypto-image" src={currency.iconUrl} alt="currency" />}
                 hoverable
