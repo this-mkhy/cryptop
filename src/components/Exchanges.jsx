@@ -1,22 +1,18 @@
-import React from 'react'
-import millify from 'millify';
-import { Collapse, Row, Col, Typography, Avatar } from 'antd';
-import HTMLReactParser from 'html-react-parser';
+// import millify from 'millify';
+// import { Collapse,Typography } from 'antd';
 import Loader from './Loader'
 import { useGetExchangesQuery } from '../services/cryptoApi.js';
 
-const { Text } = Typography;
-const { Panel } = Collapse;
+// const { Text } = Typography;
+// const { Panel } = Collapse;
 
 const Exchanges = () => {
-  const { data, isFetching } = useGetExchangesQuery();
+  const { isFetching } = useGetExchangesQuery();
   //const exchangesList = data?.data?.exchanges;
-  const coinList = data?.data?.coins
+  // const coinList = data?.data?.coins
   
   if (isFetching) 
     return <Loader />;
-
-  console.log(data)
 
   return (
     <>
