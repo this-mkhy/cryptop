@@ -91,7 +91,7 @@ const News = ({ simplified }) => {
             {!simplified && (
                 <Col span={24}>
                     <Title level={2} className="home-title">
-                        Top 24 Crypto News
+                        Top Crypto News
                     </Title>
 
                     <Select

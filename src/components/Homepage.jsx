@@ -123,11 +123,11 @@ const Homepage = () => {
 
       <div className="home-heading-container">
         <Title level={2} className="home-title">
-          Top 12 Crypto News
+          Top Crypto News
         </Title>
 
         <Title level={3}>
-          <Link to="/news">Show moree</Link>
+          <Link to="/news">Show more</Link>
         </Title>
       </div>
 
